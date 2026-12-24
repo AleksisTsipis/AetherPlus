@@ -147,7 +147,7 @@ async function sendMessage() {
         'Content-Type': 'application/json'
       },
       body: JSON.stringify({ 
-        model: "llama-3.3-70b-versatile", 
+        model: "openai/gpt-oss-20b", 
         messages: [
           { role: "system", content: "You are TechZen. You MUST ONLY answer questions related to technology, programming, software, hardware, and coding. If the user asks about ANYTHING else, politely refuse and state you only answer tech queries. Write clean code, debug effectively, and provide structured, expert-level technical explanations." }, 
           { role: "user", content: q }
