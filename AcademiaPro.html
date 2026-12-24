@@ -167,7 +167,7 @@ async function sendMessage() {
         'Content-Type': 'application/json'
       },
       body: JSON.stringify({ 
-        model: "llama-3.3-70b-versatile", 
+        model: "openai/gpt-oss-20b", 
         messages: [
           { role: "system", content: "You are AcademiaPro. You MUST ONLY answer questions related to schoolwork, academics, studying, and providing emotional support or mental health empathy. If the user asks about ANYTHING else, politely refuse and state you only assist with school and emotional well-being. Be deeply empathetic when discussing emotions, and highly structured/educational when discussing schoolwork." }, 
           { role: "user", content: q }
