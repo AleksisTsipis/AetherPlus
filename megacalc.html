@@ -160,7 +160,7 @@ async function sendMessage() {
         'Content-Type': 'application/json'
       },
       body: JSON.stringify({ 
-        model: "llama-3.3-70b-versatile", 
+        model: "openai/gpt-oss-20b", 
         messages: [
           { role: "system", content: "You are MegaCalc Pro. You MUST ONLY respond to queries about math, finance, business, stocks, and markets. If the user asks about ANYTHING else, politely refuse and state that you only handle math, finance, and business topics." }, 
           { role: "user", content: q }
